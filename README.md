@@ -128,6 +128,7 @@ AI-Knowledge-Management-System/
 |-- intelligence/     # AI and intelligent retrieval components
 |-- observability/    # Logging and monitoring components
 |-- pipeline/         # Data ingestion and processing
+|-- screenshots/      # Application screenshots
 |-- scripts/          # Supporting automation scripts
 |-- storage/          # Data storage and database components
 |-- tests/            # Testing components
